@@ -1,0 +1,8 @@
+datasets
+numpy
+scipy
+matplotlib
+pillow
+jupyter
+
+
