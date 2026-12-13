@@ -6,3 +6,4 @@ midjourney
 sd15
 data
 .github
+__pycache__
