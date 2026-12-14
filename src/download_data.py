@@ -93,7 +93,7 @@ def download_div2k() -> list[dict]:
             w, h, fmt = image_info(dst)
             rows.append({"klasse": REAL_DIR, "datei": os.path.basename(dst),
                          "quelle": f"DIV2K_valid_HR/{os.path.basename(name)}",
-                         "breite": w, "höhe": h, "format": fmt})
+                         "breite": w, "hoehe": h, "format": fmt})
     return rows
 
 
